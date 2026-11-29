@@ -47,7 +47,6 @@
 |---|---|---|
 | [fastapi-lead-scraper-pipeline](https://github.com/ryanstudio-longminh/fastapi-lead-scraper-pipeline) | Python · FastAPI | HTML lead/pricing extraction, deduplication & CSV/JSON/XLSX export |
 | [playwright-qa-visual-audit](https://github.com/ryanstudio-longminh/playwright-qa-visual-audit) | Python · Playwright | Multi-viewport (`1440px` / `768px` / `390px`) QA & visual audit CLI |
-| [threejs-product-configurator-kit](https://github.com/ryanstudio-longminh/threejs-product-configurator-kit) | TypeScript | Framework-agnostic state, PBR swatches & BIM wireframe preset kit |
 
 ---
 
