@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://trite-binder-tdvgn.ship.place/" target="_blank"><img src="https://img.shields.io/badge/🚀 Live Portfolio-Ryan.Studio 3D-6e40c9?style=for-the-badge" /></a>
+  <a href="https://ryanstudio-longminh.github.io/" target="_blank"><img src="https://img.shields.io/badge/🚀 Live Portfolio-Ryan.Studio 3D-6e40c9?style=for-the-badge" /></a>
   <a href="https://contra.com/long_minh_4k8upqa7" target="_blank"><img src="https://img.shields.io/badge/Contra-Hire Me-FF6314?style=for-the-badge&logo=contra" /></a>
   <a href="https://www.linkedin.com/in/long-minh-7bb725452/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-Long Minh-0A66C2?style=for-the-badge&logo=linkedin" /></a>
   <a href="mailto:longminh8553@gmail.com"><img src="https://img.shields.io/badge/Email-longminh8553-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -29,16 +29,25 @@
 
 ---
 
-## 🌐 Live Demo Showcase
+## 🌐 Live Demo Showcase (GitHub Pages)
 
 | Demo | Live Link | Stack |
 |---|---|---|
-| 🏢 Ryan.Studio 3D Agency | [trite-binder-tdvgn.ship.place](https://trite-binder-tdvgn.ship.place/) | Three.js · GSAP · WebGL |
-| 🏡 SOLIS — Spatial 3D Residences | [pickled-spandex-snej5.ship.place](https://pickled-spandex-snej5.ship.place/) | Three.js · 360° Walkthrough |
-| 📸 LUMINA Atelier Photography | [showy-badger-7kzq7.ship.place](https://showy-badger-7kzq7.ship.place/) | Three.js Bokeh · Lightbox · Calendar |
-| 🎬 ParentShorts 9:16 Studio | [glow-tuba-3ohsg.ship.place](https://glow-tuba-3ohsg.ship.place/) | Canvas 2D · Web Audio · TTS |
-| 🃏 Royal Deck — Custom Playing Cards | [dusty-sight-mc2gr.ship.place](https://dusty-sight-mc2gr.ship.place/) | SVG · Three.js · Download |
-| 👕 KINETIC — Streetwear 3D Lab | [short-gong-5v1uu.ship.place](https://short-gong-5v1uu.ship.place/) | Three.js · GLTF · Live Colorway |
+| 🗂️ Portfolio Hub | [ryanstudio-longminh.github.io](https://ryanstudio-longminh.github.io/) | Responsive Showcase Index |
+| 🏢 Ryan.Studio 3D Agency | [ryanstudio-longminh.github.io/portfolio](https://ryanstudio-longminh.github.io/portfolio/) | Three.js · GSAP · WebGL |
+| 🏡 SOLIS — Spatial 3D Residences | [ryanstudio-longminh.github.io/solis-3d-residences](https://ryanstudio-longminh.github.io/solis-3d-residences/) | Three.js · 360° Walkthrough |
+| 📸 LUMINA Atelier Photography | [ryanstudio-longminh.github.io/lumina-photography](https://ryanstudio-longminh.github.io/lumina-photography/) | Three.js Bokeh · Lightbox · Calendar |
+| 🎬 ParentShorts 9:16 Studio | [ryanstudio-longminh.github.io/parenting-shorts](https://ryanstudio-longminh.github.io/parenting-shorts/) | Canvas 2D · Web Audio · TTS |
+| 🃏 Royal Deck — Custom Playing Cards | [ryanstudio-longminh.github.io/royal-deck-cards](https://ryanstudio-longminh.github.io/royal-deck-cards/) | SVG · Three.js · Download |
+| 👕 KINETIC — Streetwear 3D Lab | [ryanstudio-longminh.github.io/kinetic-streetwear](https://ryanstudio-longminh.github.io/kinetic-streetwear/) | Three.js · GLTF · Live Colorway |
+
+## ⚙️ Automation & Engineering Code Repos
+
+| Repository | Language | Focus |
+|---|---|---|
+| [fastapi-lead-scraper-pipeline](https://github.com/ryanstudio-longminh/fastapi-lead-scraper-pipeline) | Python · FastAPI | HTML lead/pricing extraction, deduplication & CSV/JSON/XLSX export |
+| [playwright-qa-visual-audit](https://github.com/ryanstudio-longminh/playwright-qa-visual-audit) | Python · Playwright | Multi-viewport (`1440px` / `768px` / `390px`) QA & visual audit CLI |
+| [threejs-product-configurator-kit](https://github.com/ryanstudio-longminh/threejs-product-configurator-kit) | TypeScript | Framework-agnostic state, PBR swatches & BIM wireframe preset kit |
 
 ---
 
